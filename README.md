@@ -66,29 +66,55 @@
 
 EU law from official sources as an API: EUR‑Lex and EASA documents with metadata and, for about 84,000 of about 235,000 acts, full text in English and German, consolidated versions of key acts as valid on a day with article‑level diffs, search and AI search with source references, alerts, signed webhooks and an Atom/RSS change feed. Also available as a read‑only MCP server for AI assistants.
 
-**Areas:** EU Law · Legislation · API · Search · Webhooks · Company
+**Areas:** EU Law · Legislation · Search · Webhook · Company
 
 ## Syllogi on APIs.io
 
 Everything profiled for Syllogi is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/syllogi-eu/](https://apis.io/providers/syllogi-eu/)** — or go straight to one of the APIs or properties below.
 
-### APIs (5)
+### APIs (7)
 
 - [Syllogi AI API](https://apis.io/apis/syllogi-eu/syllogi-eu-ai-api/) — AI search, question answering with source references and AI summaries. Rate-limited and counted against the AI quota of the plan or the trial.
 - [Syllogi Alerts API](https://apis.io/apis/syllogi-eu/syllogi-eu-alerts-api/) — Alert subscriptions on acts, prefixes, document types or searches, and the organisation's Atom/RSS change feed.
 - [Syllogi Documents API](https://apis.io/apis/syllogi-eu/syllogi-eu-documents-api/) — EU legal acts by CELEX number, the change history of the stored text and consolidated versions as valid on a day.
 - [Syllogi Search API](https://apis.io/apis/syllogi-eu/syllogi-eu-search-api/) — Full-text search over metadata and stored text in English and German, EuroVoc terms and collection statistics.
 - [Syllogi Webhooks API](https://apis.io/apis/syllogi-eu/syllogi-eu-webhooks-api/) — Signed outbound webhooks for new and changed acts.
+- [Syllogi MCP Server](https://apis.io/apis/syllogi-eu/syllogi-eu-mcp-server/) — Read-only remote MCP server (Streamable HTTP) for AI assistants over EUR-Lex acts, consolidated versions as valid on a day, article-level comparisons and…
+- [Syllogi EASA API](https://apis.io/apis/syllogi-eu/syllogi-eu-easa-api/) — Editions (revisions) of the EASA Easy Access Rules books with counts of added, modified, editorial and withdrawn rules, and the rule-level changes of an…
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Syllogi Eu Webhooks](https://apis.io/asyncapis/syllogi-eu/syllogi-eu-webhooks/)
+
+#### MCP servers (1)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [Syllogi MCP Server](https://apis.io/servers/syllogi-eu/syllogi-mcp-server/)
 
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Syllogi Agentic Access](https://apis.io/agentic-access/syllogi-eu/syllogi-eu-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Syllogi Eu Context](https://apis.io/jsonld/syllogi-eu/syllogi-eu-context/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Syllogi Openapi Overlay](https://apis.io/overlays/syllogi-eu/syllogi-eu-openapi-overlay/)
 
 #### Governance rules (1)
 
@@ -104,6 +130,18 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Syllogi Domain Security](https://apis.io/security/syllogi-eu/syllogi-eu-domain-security/)
 - [Syllogi Vulnerability Disclosure](https://apis.io/security/syllogi-eu/syllogi-eu-vulnerability-disclosure/)
 
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Syllogi Plans Pricing](https://apis.io/plans/syllogi-eu/syllogi-eu-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Syllogi Rate Limits](https://apis.io/rate-limits/syllogi-eu/syllogi-eu-rate-limits/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
@@ -112,39 +150,40 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Documentation](https://www.syllogi.eu/developers)
 - [API reference](https://www.syllogi.eu/llms.txt)
 - [Pricing](https://www.syllogi.eu/pricing)
-- [Support](https://www.syllogi.eu/support)
+- [Sign up](https://www.syllogi.eu/register)
+- [Support](https://www.syllogi.eu/legal-notice/en)
 - [Terms of service](https://www.syllogi.eu/terms)
-- [Privacy policy](https://www.syllogi.eu/privacy)
+- [Privacy policy](https://www.syllogi.eu/privacy/en)
 
 ## API Evangelist rating
 
-**Kin Score 45.9** — developing · rubric 0.28.0 · scored 2026-11-23
+**Kin Score 51.1** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 76.8 |
-| Contract quality | 48.5 |
-| Contract governance | 79.1 |
-| Operational transparency | 9.5 |
+| Discoverability | 91.1 |
+| Contract quality | 61.7 |
+| Contract governance | 22.0 |
+| Operational transparency | 28.6 |
 | Developer ergonomics | 39.8 |
-| Access clarity | 25.5 |
+| Access clarity | 53.2 |
 
-**Agent readiness 33.0** — agent-ready
+**Agent readiness 32.4** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | derived (partial credit) |
-| OpenAPI Examples | partial |
-| Rate Limit Signal | — |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | unknown |
-| Well Known Catalog | — |
+| Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
@@ -155,6 +194,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
 
